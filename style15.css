@@ -1,0 +1,13 @@
+.card{
+    width: 150px;
+    padding: 30px;
+    margin: 30px;
+    background-color: lightblue;
+    text-align: center;
+}
+.card:first-child{
+    transform:translate(30px,20px);
+}
+.card:last-child{
+    transform: rotate(20deg);
+}

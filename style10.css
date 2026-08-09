@@ -1,0 +1,11 @@
+.container{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+.card{
+    width:120px;
+    padding: 30px;
+    background-color: lightblue;
+    text-align: center;
+}

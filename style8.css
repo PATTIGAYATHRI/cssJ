@@ -1,0 +1,8 @@
+.box{
+    display:inline-block;
+    width: 120px;
+    height:80px;
+    background-color: lightblue;
+    margin:10px;
+    padding:20px;
+}

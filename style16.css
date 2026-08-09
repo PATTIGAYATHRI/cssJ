@@ -1,0 +1,11 @@
+.btn{
+    background-color: blue;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    transition: 1s;
+}
+.btn:hover{
+    background-color: green;
+    transform: scale(1.1);
+}

@@ -1,0 +1,14 @@
+.title::before{
+    content: "star";
+
+}
+.title::after{
+    content: "r";
+}
+.text::first-letter{
+    font-size: 40px;
+    font-weight: bold;
+}
+.text::first-line{
+    color:blue;
+}

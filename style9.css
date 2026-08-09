@@ -1,0 +1,8 @@
+.card{
+    width: 300px;
+    height: 200px;
+    background-color: lightblue;
+    position: relative;
+    top:30px;
+    left: 50px;
+}
